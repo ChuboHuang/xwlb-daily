@@ -25,22 +25,28 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Generate yesterday report (fallback to recent days)
+      - name: Generate report (yesterday, fallback up to 4 days back)
         id: gen
         env:
           XWLB_OUT_DIR: ${{ runner.temp }}/xwlb
           XWLB_AUTOPUBLISH: '0'
         run: |
+          set -euo pipefail
           mkdir -p "$XWLB_OUT_DIR"
+          day=""
           for back in 1 2 3 4; do
-            day=$(TZ=Asia/Shanghai date -d "-$back day" +%F)
-            echo "trying $day ..."
-            if python3 tools/auto_report.py "$day" --no-publish; then
-              echo "date=$day" >> "$GITHUB_OUTPUT"
+            cand=$(TZ=Asia/Shanghai date -d "-$back day" +%F)
+            echo "trying $cand ..."
+            if python3 tools/auto_report.py "$cand" --no-publish; then
+              day="$cand"
               break
             fi
           done
-          test -n "${{ steps.gen.outputs.date }}"
+          if [ -z "$day" ]; then
+            echo "no report could be generated" >&2
+            exit 1
+          fi
+          echo "date=$day" >> "$GITHUB_OUTPUT"
 
       - name: Publish to GitHub Pages
         env:
