@@ -17,11 +17,11 @@ h1{font-size:31px;margin:4px 0 2px;letter-spacing:1px}
 .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;position:relative;z-index:1}
 .chip{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);padding:3px 12px;border-radius:999px;font-size:13px}
 .chip a{color:#fff;text-decoration:none;border-bottom:1px dashed rgba(255,255,255,.6)}
-nav.toc{display:block;margin:16px 0 6px;line-height:1.9}
-nav.toc a{display:inline-block;font-size:13px;text-decoration:none;color:#5a4034;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;margin:0 6px 8px 0}
-nav.toc a em.tg{font-style:normal;font-weight:600;color:var(--accent2);margin:0 3px 0 1px}
-nav.toc br{line-height:0}
-nav.toc a:hover{border-color:var(--accent2);color:var(--accent)}
+header.top{margin-bottom:8px}
+nav.toc{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:16px 0 0;position:relative;z-index:1}
+nav.toc a{display:inline-flex;align-items:center;gap:5px;font-size:13px;line-height:1.5;text-decoration:none;color:#fff;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:4px 12px}
+nav.toc a em.tg{font-style:normal;font-weight:600;color:#ffe0b8;margin:0}
+nav.toc a:hover{background:rgba(255,255,255,.26);border-color:rgba(255,255,255,.55)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0}
 h2{font-size:20px;margin:26px 0 10px;padding-left:12px;border-left:5px solid var(--accent);letter-spacing:.5px}
 .card .no{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:15px;align-items:center;justify-content:center;float:left;margin:4px 14px 6px 0}
@@ -37,7 +37,7 @@ h2{font-size:20px;margin:26px 0 10px;padding-left:12px;border-left:5px solid var
 .bar .seg b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 .bar .seg i{font-style:normal;opacity:.85;font-size:10.5px}
 .cap{font-size:12.5px;color:var(--muted);margin:2px 0 4px}
-.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:14px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:24px}
 .hero .lead{padding:20px 22px;background:linear-gradient(150deg,#8b1e1e,#a63d2c);color:#fff;border-radius:14px}
 .lead h3{font-size:19px;margin:8px 0 6px;line-height:1.55}
 .lead p{margin:6px 0;opacity:.95}
@@ -60,7 +60,7 @@ h2{font-size:20px;margin:26px 0 10px;padding-left:12px;border-left:5px solid var
 .fast li b{font-size:15.5px}
 .fast li p{margin:2px 0 0;color:#353a41;font-size:14px}
 footer{margin-top:30px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
-@media(max-width:720px){.hero{grid-template-columns:1fr}.bar{height:48px}.bar .seg b{font-size:0}.bar .seg i{font-size:11px}}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.bar{height:48px}.bar .seg b{font-size:0}.bar .seg i{font-size:11px}nav.toc a{font-size:12.5px;padding:4px 10px}}
 @media print{body{background:#fff}nav.toc{display:none}}
 
 .sum-list{display:flex;flex-direction:column;gap:7px}
@@ -83,9 +83,8 @@ footer{margin-top:30px;font-size:12.5px;color:var(--muted);border-top:1px solid 
     <span class="chip">完整版：<a href="https://tv.cctv.com/2026/12/26/VIDEZ3nVPjEQvjveB7KYlFAq261226.shtml" target="_blank" rel="noopener">央视网回看</a></span>
     <span class="chip">重点条目：24 条（含快讯 13 条）</span>
   </div>
+  <nav class="toc"><a href="#summary">速览</a><a href="#hero">头条</a><a href="#n1">重点条目</a><a href="#n1">01 <em class="tg">时政</em> 用心用情守护灾区群众温暖过冬</a><a href="#n2">02 <em class="tg">时政</em> 河南鹤壁：转变作风</a><a href="#n3">03 <em class="tg">党建</em> 今年前11个月 高技术产业引资</a><a href="#n4">04 <em class="tg">民生</em> 今年以来全国省际贸易持续向好</a><a href="#n5">05 <em class="tg">经济</em> 各地有序推进高标准农田建设</a><a href="#n6">06 <em class="tg">政策</em> “深蓝” 我国海洋装备创新能力持续增强</a><a href="#n7">07 <em class="tg">政策</em> 我国建立新药首发价格形成机制</a><a href="#n8">08 <em class="tg">科技</em> 流失80载 子弹库战国帛书全部回归</a><a href="#n9">09 <em class="tg">基层</em> 新场景新业态 北方冰雪游持续升温</a><a href="#n10">10 <em class="tg">国际</em> 俄乌第一轮停火结束</a><a href="#n11">11 <em class="tg">国际</em> 超强厄尔尼诺持续</a><a href="#fast-dom">12 <em class="tg">快讯</em> 国内联播快讯</a><a href="#fast-intl">13 <em class="tg">快讯</em> 国际联播快讯</a></nav>
 </header>
-
-<nav class="toc"><a href="#summary">速览</a><a href="#hero">头条</a><a href="#n1">重点条目</a><a href="#n1">01 <em class="tg">时政</em> 用心用情守护灾区群众温暖过冬</a><a href="#n2">02 <em class="tg">时政</em> 河南鹤壁：转变作风</a><a href="#n3">03 <em class="tg">党建</em> 今年前11个月 高技术产业引资</a><a href="#n4">04 <em class="tg">民生</em> 今年以来全国省际贸易持续向好</a><a href="#n5">05 <em class="tg">经济</em> 各地有序推进高标准农田建设</a><a href="#n6">06 <em class="tg">政策</em> “深蓝” 我国海洋装备创新能力持续增强</a><a href="#n7">07 <em class="tg">政策</em> 我国建立新药首发价格形成机制</a><a href="#n8">08 <em class="tg">科技</em> 流失80载 子弹库战国帛书全部回归</a><a href="#n9">09 <em class="tg">基层</em> 新场景新业态 北方冰雪游持续升温</a><br><a href="#n10">10 <em class="tg">国际</em> 俄乌第一轮停火结束</a><br><a href="#n11">11 <em class="tg">国际</em> 超强厄尔尼诺持续</a><br><a href="#fast-dom">12 国内联播快讯</a><br><a href="#fast-intl">13 国际联播快讯</a></nav>
 
 <section id="summary">
   <h2>今日速览</h2>
@@ -172,7 +171,7 @@ footer{margin-top:30px;font-size:12.5px;color:var(--muted);border-top:1px solid 
 
 <footer>
   本日报由自动化整理生成，内容来源：央视网（CCTV）《新闻联播》官方页面及新华社、人民网等公开报道；时长为按节目画面估算的近似值；仅作个人学习参考。<br>
-  日期：2026年12月26日 · 生成时间：2026-12-27 15:39（北京时间）
+  日期：2026年12月26日 · 生成时间：2026-12-27 15:47（北京时间）
 </footer>
 </div>
 <script src="assets/calendar.js" defer></script>
