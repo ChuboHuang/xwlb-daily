@@ -17,11 +17,17 @@ h1{font-size:31px;margin:4px 0 2px;letter-spacing:1px}
 .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;position:relative;z-index:1}
 .chip{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);padding:3px 12px;border-radius:999px;font-size:13px}
 .chip a{color:#fff;text-decoration:none;border-bottom:1px dashed rgba(255,255,255,.6)}
-header.top{margin-bottom:8px}
-nav.toc{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:16px 0 0;position:relative;z-index:1}
-nav.toc a{display:inline-flex;align-items:center;gap:5px;font-size:13px;line-height:1.5;text-decoration:none;color:#fff;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:4px 12px}
-nav.toc a em.tg{font-style:normal;font-weight:600;color:#ffe0b8;margin:0}
-nav.toc a:hover{background:rgba(255,255,255,.26);border-color:rgba(255,255,255,.55)}
+header.top{margin-bottom:10px}
+.navmain{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px;position:relative;z-index:1}
+.navmain a{display:inline-flex;align-items:center;font-size:17px;font-weight:700;letter-spacing:2px;line-height:1.35;text-decoration:none;border-radius:999px;padding:7px 22px;box-shadow:0 2px 6px rgba(0,0,0,.16);transition:transform .15s,box-shadow .15s}
+.navmain a:hover{transform:translateY(-1px);box-shadow:0 4px 10px rgba(0,0,0,.22)}
+.navmain a.nv-sum{background:#f7c96b;color:#5c2a10}
+.navmain a.nv-hero{background:#fff;color:#9a2e22}
+.navmain a.nv-top{background:#2f7d78;color:#fff}
+nav.toc{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:2px 0 4px}
+nav.toc a{display:inline-flex;align-items:center;gap:5px;font-size:13.5px;line-height:1.5;text-decoration:none;color:#5a4034;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+nav.toc a em.tg{font-style:normal;font-weight:600;color:#fff;background:var(--accent2);border-radius:3px;padding:0 5px;font-size:11px;line-height:1.7;margin:0}
+nav.toc a:hover{border-color:var(--accent2);color:var(--accent)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0}
 h2{font-size:20px;margin:26px 0 10px;padding-left:12px;border-left:5px solid var(--accent);letter-spacing:.5px}
 .card .no{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:15px;align-items:center;justify-content:center;float:left;margin:4px 14px 6px 0}
@@ -60,7 +66,7 @@ h2{font-size:20px;margin:26px 0 10px;padding-left:12px;border-left:5px solid var
 .fast li b{font-size:15.5px}
 .fast li p{margin:2px 0 0;color:#353a41;font-size:14px}
 footer{margin-top:30px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
-@media(max-width:720px){.hero{grid-template-columns:1fr}.bar{height:48px}.bar .seg b{font-size:0}.bar .seg i{font-size:11px}nav.toc a{font-size:12.5px;padding:4px 10px}}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.bar{height:48px}.bar .seg b{font-size:0}.bar .seg i{font-size:11px}nav.toc a{font-size:12.5px;padding:4px 10px}.navmain a{font-size:15.5px;padding:6px 18px}}
 @media print{body{background:#fff}nav.toc{display:none}}
 
 .sum-list{display:flex;flex-direction:column;gap:7px}
@@ -83,12 +89,14 @@ footer{margin-top:30px;font-size:12.5px;color:var(--muted);border-top:1px solid 
     <span class="chip">完整版：<a href="https://tv.cctv.com/2026/12/25/VIDEOz4DnGFFpVgHnjlLUJL0261225.shtml" target="_blank" rel="noopener">央视网回看</a></span>
     <span class="chip">重点条目：18 条（含快讯 7 条）</span>
   </div>
-  <nav class="toc"><a href="#summary">速览</a><a href="#hero">头条</a><a href="#n1">重点条目</a><a href="#n1">01 <em class="tg">时政</em> 中共中央政治局召开民主生活会</a><a href="#n2">02 <em class="tg">时政</em> 深入基层宣讲 推动全会精神走深走实</a><a href="#n3">03 <em class="tg">党建</em> 中共中央组织部下发通知</a><a href="#n4">04 <em class="tg">民生</em> 各地各部门出台多项关爱举措</a><a href="#n5">05 <em class="tg">经济</em> 今年我国粮食收购达4亿吨</a><a href="#n6">06 <em class="tg">政策</em> 2027年更加积极有效的财政政策</a><a href="#n7">07 <em class="tg">政策</em> 国家推出30项举措促进民营经济</a><a href="#n8">08 <em class="tg">科技</em> 神舟二十四号载人飞行任务满一个月</a><a href="#n9">09 <em class="tg">基层</em> 冰雪橙园里的抢收接力</a><a href="#n10">10 <em class="tg">时政</em> “新征程上的奋斗者”中外记者见面会</a><a href="#n11">11 <em class="tg">国际</em> 俄乌阶段性停火首日局势总体平稳</a><a href="#fast-dom">12 <em class="tg">快讯</em> 国内联播快讯</a><a href="#fast-intl">13 <em class="tg">快讯</em> 国际联播快讯</a></nav>
+  <nav class="navmain"><a class="nv-sum" href="#summary">速览</a><a class="nv-hero" href="#hero">头条</a><a class="nv-top" href="#n1">重点条目</a></nav>
 </header>
+
+<nav class="toc"><a href="#n1">01 <em class="tg" style="background:#b23a2e">时政</em> 中共中央政治局召开民主生活会</a><a href="#n2">02 <em class="tg" style="background:#b23a2e">时政</em> 深入基层宣讲 推动全会精神走深走实</a><a href="#n3">03 <em class="tg" style="background:#9c2a54">党建</em> 中共中央组织部下发通知</a><a href="#n4">04 <em class="tg" style="background:#2e6fbd">民生</em> 各地各部门出台多项关爱举措</a><a href="#n5">05 <em class="tg" style="background:#1f7f6e">经济</em> 今年我国粮食收购达4亿吨</a><a href="#n6">06 <em class="tg" style="background:#a06a16">政策</em> 2027年更加积极有效的财政政策</a><a href="#n7">07 <em class="tg" style="background:#a06a16">政策</em> 国家推出30项举措促进民营经济</a><a href="#n8">08 <em class="tg" style="background:#6d4cc4">科技</em> 神舟二十四号载人飞行任务满一个月</a><a href="#n9">09 <em class="tg" style="background:#5b7c22">基层</em> 冰雪橙园里的抢收接力</a><a href="#n10">10 <em class="tg" style="background:#b23a2e">时政</em> “新征程上的奋斗者”中外记者见面会</a><a href="#n11">11 <em class="tg" style="background:#4f6478">国际</em> 俄乌阶段性停火首日局势总体平稳</a><a href="#fast-dom">12 <em class="tg" style="background:#b5651d">快讯</em> 国内联播快讯</a><a href="#fast-intl">13 <em class="tg" style="background:#b5651d">快讯</em> 国际联播快讯</a></nav>
 
 <section id="summary">
   <h2>今日速览</h2>
-  <div class="sum-list"><div class="sum-item"><span class="sum-no">1</span><span class="tag">时政</span><p><b>中共中央政治局召开民主生活会</b>：中共中央总书记习近平主持会议并发表重要讲话。</p></div><div class="sum-item"><span class="sum-no">2</span><span class="tag">时政</span><p><b>深入基层宣讲 推动全会精神走深走实</b>：连日来，内蒙古、福建、重庆、共青团中央结合各自实际，组织开展形式多样的基层宣讲，推动党的二十届五中全会精神深入人心、落地落实。</p></div><div class="sum-item"><span class="sum-no">3</span><span class="tag">党建</span><p><b>中共中央组织部下发通知</b>：通知要求，要全面准确掌握生活困难党员、老党员、老干部基本情况，用心用情、广泛深入开展走访慰问。</p></div><div class="sum-item"><span class="sum-no">4</span><span class="tag">民生</span><p><b>各地各部门出台多项关爱举措</b>：元旦、春节临近，各地各部门通过发放生活补助、加强探访关爱等措施，保障困难群众温暖过节。</p></div><div class="sum-item"><span class="sum-no">5</span><span class="tag">经济</span><p><b>今年我国粮食收购达4亿吨</b>：记者从国家粮食和物资储备局了解到，目前，我国秋粮收购有序推进、进度过半。</p></div><div class="sum-item"><span class="sum-no">6</span><span class="tag">政策</span><p><b>2027年更加积极有效的财政政策</b>：记者从财政部了解到，2027年，我国将实施更加积极有效的财政政策，加力稳就业、稳企业、稳市场、稳预期，为经济持续向新向优向好发展和社会和谐稳定提供有力保障。</p></div><div class="sum-item"><span class="sum-no">7</span><span class="tag">政策</span><p><b>国家推出30项举措促进民营经济</b>：国家发展改革委、最高人民法院等七部门近日联合实施“法治护航民营经济”行动，出台30项务实举措，深入落实民营经济促进法。</p></div><div class="sum-item"><span class="sum-no">8</span><span class="tag">科技</span><p><b>神舟二十四号载人飞行任务满一个月</b>：12月25日，航天员汤洪波、武毅进驻中国空间站已满30天，航天员朱杨柱正在执行我国首次一年期在轨驻留试验，目前空间站各项工作进展顺利，多项科学实验和试验正高效推进。</p></div><div class="sum-item"><span class="sum-no">9</span><span class="tag">基层</span><p><b>冰雪橙园里的抢收接力</b>：近日，我国中东部部分地区出现大范围雨雪冰冻天气，在湖北秭归县，丰收在望的橙园被突然袭来的冰雪覆盖。</p></div><div class="sum-item"><span class="sum-no">10</span><span class="tag">时政</span><p><b>“新征程上的奋斗者”中外记者见面会</b>：五位全国关心下一代“最美五老”代表围绕“贡献‘五老’力量培育时代新人”主题与中外记者见面交流，分享各自在青少年红色教育、科技教育、普法帮教等多个领域，关爱下一代健康成长成才的暖心故事。</p></div><div class="sum-item"><span class="sum-no">11</span><span class="tag">国际</span><p><b></b>俄乌阶段性停火首日局势总体平稳 俄罗斯扩大禁止入境名单以回应欧盟制裁。</p></div><div class="sum-item"><span class="sum-no">12</span><span class="tag">快讯</span><p><b>国内联播快讯</b>：4条：国务院安委办应急管理部调度部署岁末年初安全防范工作；全国2.32亿卷件土地确权档案移交进馆；阿坝至成都东特高压交流工程建成投运；我国开启中国大洋101航次科考。</p></div><div class="sum-item"><span class="sum-no">13</span><span class="tag">快讯</span><p><b>国际联播快讯</b>：3条：以称将配合美封锁伊朗称坚决回应侵略；冬季风暴影响扩大洪水威胁美数千万人；超强厄尔尼诺导致拉美多国遭遇极端天气。</p></div></div>
+  <div class="sum-list"><div class="sum-item"><span class="sum-no">1</span><span class="tag" style="background:#b23a2e">时政</span><p><b>中共中央政治局召开民主生活会</b>：中共中央总书记习近平主持会议并发表重要讲话。</p></div><div class="sum-item"><span class="sum-no">2</span><span class="tag" style="background:#b23a2e">时政</span><p><b>深入基层宣讲 推动全会精神走深走实</b>：连日来，内蒙古、福建、重庆、共青团中央结合各自实际，组织开展形式多样的基层宣讲，推动党的二十届五中全会精神深入人心、落地落实。</p></div><div class="sum-item"><span class="sum-no">3</span><span class="tag" style="background:#9c2a54">党建</span><p><b>中共中央组织部下发通知</b>：通知要求，要全面准确掌握生活困难党员、老党员、老干部基本情况，用心用情、广泛深入开展走访慰问。</p></div><div class="sum-item"><span class="sum-no">4</span><span class="tag" style="background:#2e6fbd">民生</span><p><b>各地各部门出台多项关爱举措</b>：元旦、春节临近，各地各部门通过发放生活补助、加强探访关爱等措施，保障困难群众温暖过节。</p></div><div class="sum-item"><span class="sum-no">5</span><span class="tag" style="background:#1f7f6e">经济</span><p><b>今年我国粮食收购达4亿吨</b>：记者从国家粮食和物资储备局了解到，目前，我国秋粮收购有序推进、进度过半。</p></div><div class="sum-item"><span class="sum-no">6</span><span class="tag" style="background:#a06a16">政策</span><p><b>2027年更加积极有效的财政政策</b>：记者从财政部了解到，2027年，我国将实施更加积极有效的财政政策，加力稳就业、稳企业、稳市场、稳预期，为经济持续向新向优向好发展和社会和谐稳定提供有力保障。</p></div><div class="sum-item"><span class="sum-no">7</span><span class="tag" style="background:#a06a16">政策</span><p><b>国家推出30项举措促进民营经济</b>：国家发展改革委、最高人民法院等七部门近日联合实施“法治护航民营经济”行动，出台30项务实举措，深入落实民营经济促进法。</p></div><div class="sum-item"><span class="sum-no">8</span><span class="tag" style="background:#6d4cc4">科技</span><p><b>神舟二十四号载人飞行任务满一个月</b>：12月25日，航天员汤洪波、武毅进驻中国空间站已满30天，航天员朱杨柱正在执行我国首次一年期在轨驻留试验，目前空间站各项工作进展顺利，多项科学实验和试验正高效推进。</p></div><div class="sum-item"><span class="sum-no">9</span><span class="tag" style="background:#5b7c22">基层</span><p><b>冰雪橙园里的抢收接力</b>：近日，我国中东部部分地区出现大范围雨雪冰冻天气，在湖北秭归县，丰收在望的橙园被突然袭来的冰雪覆盖。</p></div><div class="sum-item"><span class="sum-no">10</span><span class="tag" style="background:#b23a2e">时政</span><p><b>“新征程上的奋斗者”中外记者见面会</b>：五位全国关心下一代“最美五老”代表围绕“贡献‘五老’力量培育时代新人”主题与中外记者见面交流，分享各自在青少年红色教育、科技教育、普法帮教等多个领域，关爱下一代健康成长成才的暖心故事。</p></div><div class="sum-item"><span class="sum-no">11</span><span class="tag" style="background:#4f6478">国际</span><p><b></b>俄乌阶段性停火首日局势总体平稳 俄罗斯扩大禁止入境名单以回应欧盟制裁。</p></div><div class="sum-item"><span class="sum-no">12</span><span class="tag" style="background:#b5651d">快讯</span><p><b>国内联播快讯</b>：4条：国务院安委办应急管理部调度部署岁末年初安全防范工作；全国2.32亿卷件土地确权档案移交进馆；阿坝至成都东特高压交流工程建成投运；我国开启中国大洋101航次科考。</p></div><div class="sum-item"><span class="sum-no">13</span><span class="tag" style="background:#b5651d">快讯</span><p><b>国际联播快讯</b>：3条：以称将配合美封锁伊朗称坚决回应侵略；冬季风暴影响扩大洪水威胁美数千万人；超强厄尔尼诺导致拉美多国遭遇极端天气。</p></div></div>
 </section>
 
 <div class="hero" id="hero">
@@ -98,65 +106,65 @@ footer{margin-top:30px;font-size:12.5px;color:var(--muted);border-top:1px solid 
     <p>中共中央总书记习近平主持会议并发表重要讲话。会前，有关方面作了认真准备。中央政治局同志同有关负责同志谈心谈话，听取意见建议，撰写发言提纲。会议听取关于2026年中央政治局贯彻执行中央八项规定情况的报告和关于2026年整治形式主义为基层减负工作情况的报告。中央政治局的同志逐个发言，围绕会议主题，对照《中共中央政治局关于加强和维护党中央集中统一领导的若干规定》、《中共中央政治局贯彻落实中央八项规定实施细则》，主动查摆、深刻剖析，开诚布公、坦诚相待，气氛严肃认真，收到预期效果。中央政治局同志的发言，聚焦5个重点。一是带头强化对党忠诚、坚持党中央集中统一领导，二是带头加强党性修养、保持政治本色，三是带头贯彻执行民主集中制、规范履职用权，四是带头树立和践行正确政绩观、积极担当实干，五是带头落实管党治党政治责任、从严管理监督。会议强调，今年以来，面对国内外形势带来的严峻挑战，以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，推动党和国家事业……</p>
     <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTI6JRi7mVzcrJxzOVlKytF261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
   </div>
-  <div class="stats"><div class="stat"><div class="stat-h"><i class="dot" style="background:#b63b2a">02</i><em class="tag">时政</em><b>深入基层宣讲 推动全会精神走深走实</b></div><p class="stat-p">连日来，内蒙古、福建、重庆、共青团中央结合各自实际，组织开展形式多样的基层宣讲，推动党的二十届五中全会精神深入人心、落地落实。</p></div><div class="stat"><div class="stat-h"><i class="dot" style="background:#c8743a">03</i><em class="tag">党建</em><b>中共中央组织部下发通知</b></div><p class="stat-p">通知要求，要全面准确掌握生活困难党员、老党员、老干部基本情况，用心用情、广泛深入开展走访慰问。</p></div><div class="stat"><div class="stat-h"><i class="dot" style="background:#d78b3f">04</i><em class="tag">民生</em><b>各地各部门出台多项关爱举措</b></div><p class="stat-p">元旦、春节临近，各地各部门通过发放生活补助、加强探访关爱等措施，保障困难群众温暖过节。</p></div><div class="stat"><div class="stat-h"><i class="dot" style="background:#c7a23c">05</i><em class="tag">经济</em><b>今年我国粮食收购达4亿吨</b></div><p class="stat-p">记者从国家粮食和物资储备局了解到，目前，我国秋粮收购有序推进、进度过半。</p></div></div>
+  <div class="stats"><div class="stat"><div class="stat-h"><i class="dot" style="background:#b63b2a">02</i><em class="tag" style="background:#b23a2e">时政</em><b>深入基层宣讲 推动全会精神走深走实</b></div><p class="stat-p">连日来，内蒙古、福建、重庆、共青团中央结合各自实际，组织开展形式多样的基层宣讲，推动党的二十届五中全会精神深入人心、落地落实。</p></div><div class="stat"><div class="stat-h"><i class="dot" style="background:#c8743a">03</i><em class="tag" style="background:#9c2a54">党建</em><b>中共中央组织部下发通知</b></div><p class="stat-p">通知要求，要全面准确掌握生活困难党员、老党员、老干部基本情况，用心用情、广泛深入开展走访慰问。</p></div><div class="stat"><div class="stat-h"><i class="dot" style="background:#d78b3f">04</i><em class="tag" style="background:#2e6fbd">民生</em><b>各地各部门出台多项关爱举措</b></div><p class="stat-p">元旦、春节临近，各地各部门通过发放生活补助、加强探访关爱等措施，保障困难群众温暖过节。</p></div><div class="stat"><div class="stat-h"><i class="dot" style="background:#c7a23c">05</i><em class="tag" style="background:#1f7f6e">经济</em><b>今年我国粮食收购达4亿吨</b></div><p class="stat-p">记者从国家粮食和物资储备局了解到，目前，我国秋粮收购有序推进、进度过半。</p></div></div>
 </div>
 
 <h2 id="top">重点条目</h2>
 <article class="card" id="n1">
   <div class="no" style="background:#9a2e22">01</div>
-  <h3><span class="tag">时政</span>中共中央政治局召开民主生活会强调 持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开 中共中央总书记习近平主持会议并发表重要讲话<span class="dur">约9:14</span></h3>
+  <h3><span class="tag" style="background:#b23a2e">时政</span>中共中央政治局召开民主生活会强调 持之以恒推进全面从严治党 以实际行动迎接党的二十一大胜利召开 中共中央总书记习近平主持会议并发表重要讲话<span class="dur">约9:14</span></h3>
   <p style="clear:both">中共中央总书记习近平主持会议并发表重要讲话。会前，有关方面作了认真准备。中央政治局同志同有关负责同志谈心谈话，听取意见建议，撰写发言提纲。会议听取关于2026年中央政治局贯彻执行中央八项规定情况的报告和关于2026年整治形式主义为基层减负工作情况的报告。</p><p>中央政治局的同志逐个发言，围绕会议主题，对照《中共中央政治局关于加强和维护党中央集中统一领导的若干规定》、《中共中央政治局贯彻落实中央八项规定实施细则》，主动查摆、深刻剖析，开诚布公、坦诚相待，气氛严肃认真，收到预期效果。中央政治局同志的发言，聚焦5个重点。</p><p>一是带头强化对党忠诚、坚持党中央集中统一领导，二是带头加强党性修养、保持政治本色，三是带头贯彻执行民主集中制、规范履职用权，四是带头树立和践行正确政绩观、积极担当实干，五是带头落实管党治党政治责任、从严管理监督。会议强调，今年以来，面对国内外形势带来的严峻挑战，以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，推动党和国家事业取得新进展新成效，实现“十五五”良好开局。</p><p>我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化，民生保障力度加大，安全屏障持续筑牢，社会大局保持稳定。成绩来之不易，值得倍加珍惜。中央政治局的同志一致认为，党和国家事业取得新的重大成就，根本在于以习近平同志为核心的党中央领航掌舵，在于习近平新时代中国特色社会主义思想科学指引。</p><p>全党必须深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。明年是党和国家政治生活中的重要一年，要完整准确全面贯彻新发展理念，加快构建新发展格局，着力推动高质量发展，推动经济持续向新向优向好发展，保持社会和谐稳定，持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。</p><p>习近平对中央政治局各位同志的对照检查发言一一点评、逐一提出要求，并进行了总结。他指出，这次民主生活会开得很有成效，增强了中央政治局的凝聚力、战斗力、向心力，对于坚定必胜信心、保持战略定力，以中国式现代化全面推进强国建设、民族复兴伟业，具有重要作用。</p><p>习近平强调，党的十八大以来，我们从中央政治局做起，从作风建设入手，着力纠治“四风”，久久为功，成效显著。今年在全党开展树立和践行正确政绩观学习教育，深入查改政绩观偏差问题，以作风建设新成效不断赢得人民群众信任和拥护。</p>
   <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTI6JRi7mVzcrJxzOVlKytF261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
 </article><article class="card" id="n2">
   <div class="no" style="background:#b63b2a">02</div>
-  <h3><span class="tag">时政</span>【学习贯彻党的二十届五中全会精神】深入基层宣讲 推动全会精神走深走实<span class="dur">约1:43</span></h3>
+  <h3><span class="tag" style="background:#b23a2e">时政</span>【学习贯彻党的二十届五中全会精神】深入基层宣讲 推动全会精神走深走实<span class="dur">约1:43</span></h3>
   <p style="clear:both">连日来，内蒙古、福建、重庆、共青团中央结合各自实际，组织开展形式多样的基层宣讲，推动党的二十届五中全会精神深入人心、落地落实。学习贯彻党的二十届五中全会精神，内蒙古组织各级各类宣讲团，深入机关、企业、校园、农村牧区等地，围绕群众关切，开展对象化、分众化、互动化宣讲，推动全会精神在基层落地生根。</p><p>福建充分发挥理论宣讲专家、百姓宣讲团、青年讲师团等宣讲队伍作用，聚焦“深化党建引领基层治理”“全会精神润乡村理念宣讲聚民心”等主题，用群众喜闻乐见的方式，回应百姓关切。重庆组建市委宣讲团和400多个基层宣讲队，围绕全面从严治党的伟大成就、持之以恒推进全面从严治党的重大部署，深入城镇社区、村社院坝、企业高校等，开展一系列集中宣讲和微宣讲。</p><p>共青团中央组织青年讲师团赴31个省份60余个城市举办学习贯彻五中全会精神宣讲报告会，用鲜活案例、生动语言、翔实数据，全面准确宣讲全会精神，引导广大青年与党同心、跟党奋斗。</p>
   <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTIEdzfZ2SF3o89oyjvxQpi261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
 </article><article class="card" id="n3">
   <div class="no" style="background:#c8743a">03</div>
-  <h3><span class="tag">党建</span>中共中央组织部下发通知要求 在元旦春节期间开展走访慰问生活困难党员、老党员、老干部活动<span class="dur">约1:43</span></h3>
+  <h3><span class="tag" style="background:#9c2a54">党建</span>中共中央组织部下发通知要求 在元旦春节期间开展走访慰问生活困难党员、老党员、老干部活动<span class="dur">约1:43</span></h3>
   <p style="clear:both">通知要求，要全面准确掌握生活困难党员、老党员、老干部基本情况，用心用情、广泛深入开展走访慰问。要推动落实好离退休干部待遇，精心做好新中国成立前入党的农村老党员和未享受离退休待遇的城镇老党员生活补贴发放工作。要切实加强组织领导，巩固拓展树立和践行正确政绩观学习教育成果，带头“四下基层”，力戒形式主义、官僚主义，统筹做好各项工作，确保人民群众度过欢乐平安祥和的节日。</p><p>要充分发挥走访慰问的政治功能，引导广大党员、干部更加紧密团结在以习近平同志为核心的党中央周围，勠力同心、奋发进取，以实际行动迎接党的二十一大胜利召开。</p>
   <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTIyQDE1mx59wapvj12VCLj261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
 </article><article class="card" id="n4">
   <div class="no" style="background:#d78b3f">04</div>
-  <h3><span class="tag">民生</span>各地各部门出台多项关爱举措 保障困难群众温暖过节<span class="dur">约1:43</span></h3>
+  <h3><span class="tag" style="background:#2e6fbd">民生</span>各地各部门出台多项关爱举措 保障困难群众温暖过节<span class="dur">约1:43</span></h3>
   <p style="clear:both">元旦、春节临近，各地各部门通过发放生活补助、加强探访关爱等措施，保障困难群众温暖过节。近日，民政部、财政部印发通知，向特困人员、孤儿等困难群众发放一次性生活补助，目前发放工作已有序完成。在发放过程中，各级民政部门全面开展走访探视，用足用好各项救助政策，及时帮扶困难群众。</p><p>甘肃、宁夏等今年受灾地区加强了受灾人员救助与相关社会救助政策的衔接，为困难群众提供救助帮扶。民政部要求，各地在走访过程中要向救助对象同步发放“幸福清单”，让各项救助帮扶政策一目了然。黑龙江等地将困难群众的需求同步上传至探访关爱小程序，便于各级工作人员跟踪帮扶。</p><p>山东东营建立“幸福清单”“需求清单”和延伸服务“暖心清单”，三单联动兜牢困难群众生活保障底线。同时，各地引导慈善组织等社会力量开展结对关爱。针对雨雪天气，陕西岚皋、浙江温州、江西吉安等地加大对分散供养人员及空巢、留守老人的走访照料和陪护力度，保障他们安全温暖过冬。</p>
   <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTIQ84qkpDZFAOwHUXM2EXm261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
 </article><article class="card" id="n5">
   <div class="no" style="background:#c7a23c">05</div>
-  <h3><span class="tag">经济</span>今年我国粮食收购达4亿吨 市场运行平稳<span class="dur">约1:43</span></h3>
+  <h3><span class="tag" style="background:#1f7f6e">经济</span>今年我国粮食收购达4亿吨 市场运行平稳<span class="dur">约1:43</span></h3>
   <p style="clear:both">记者从国家粮食和物资储备局了解到，目前，我国秋粮收购有序推进、进度过半。全年粮食市场运行平稳，库存充足。临近年底，秋粮收购进入高峰。在黑龙江桦南县，眼下虽然天寒地冻，运粮车却没停。扦样、验质、过磅，企业开足马力收购，保障农民顺畅售粮。作为全国最大的商品粮基地，黑龙江每年超过1000亿斤粮食卖到了全国。</p><p>在佳木斯国家农高区铁路货场，种粮大户、合作社、中小粮商等各类主体的零散粮源，在这里不断集结编组，铁海联运发往各地。粮食有序跨区流通的同时，眼下，在不少粮食主产区，今年的新粮也加快就地加工转化。今年，全国粮食市场化收购超九成，呈现出购销活、价格稳、优粮优价的突出特点：稻谷价格在最低收购价政策支撑下保持稳定；玉米价格随着市场粮源数量变化略有波动；国产大豆价格显著高于上年同期；优质食味稻、高蛋白大豆市场供不应求，预计全年粮食收购量保持在4亿吨水平。</p><p>市场流通总体顺畅，主要谷物供给充裕。</p>
   <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTI80Dn8m8pb3Eg6ABbPosg261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
 </article><article class="card" id="n6">
   <div class="no" style="background:#a89a3e">06</div>
-  <h3><span class="tag">政策</span>2027年更加积极有效的财政政策将着力惠民生增后劲<span class="dur">约1:43</span></h3>
+  <h3><span class="tag" style="background:#a06a16">政策</span>2027年更加积极有效的财政政策将着力惠民生增后劲<span class="dur">约1:43</span></h3>
   <p style="clear:both">记者从财政部了解到，2027年，我国将实施更加积极有效的财政政策，加力稳就业、稳企业、稳市场、稳预期，为经济持续向新向优向好发展和社会和谐稳定提供有力保障。2027年，财政政策更加积极有效，既要用好用足政策空间，保持适当支出强度；更要突出提效，精准发力，使政策效果更好、资金效益更高。</p><p>要扩大支出规模，对经济增长形成有力支撑。优化支出结构，倾斜支持惠民生、保安全、增后劲等重点领域。2027年，更加积极有效的财政政策将支持扩大内需，大力提振居民消费和民间投资，优化实施财政金融协同促内需政策。提高政府投资效益，强化对“六张网”“两重”等重点领域的支持，合理加快资金支出进度，尽快形成实物工作量。</p><p>此外，更加积极有效的财政政策还将支持科技创新和产业创新深度融合，扎实推进乡村全面振兴。兜牢兜实“三保”底线，把更多资金向基层、急需处倾斜，推动基层财政平稳运行。更加注重投资于人，着力保障和改善民生。促进高质量充分就业，落实学前一年免保育教育费、育儿补贴政策，适当提高城乡居民基础养老金和退休人员基本养老金。</p>
   <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTIzmk9NVf0g063PeveGzxI261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
 </article><article class="card" id="n7">
   <div class="no" style="background:#98953f">07</div>
-  <h3><span class="tag">政策</span>国家推出30项举措促进民营经济高质量发展<span class="dur">约1:43</span></h3>
+  <h3><span class="tag" style="background:#a06a16">政策</span>国家推出30项举措促进民营经济高质量发展<span class="dur">约1:43</span></h3>
   <p style="clear:both">国家发展改革委、最高人民法院等七部门近日联合实施“法治护航民营经济”行动，出台30项务实举措，深入落实民营经济促进法。这批举措聚焦保障公平竞争、规范涉企执法、依法保护合法权益、完善投融资支持等七个方面。在保障公平竞争方面提出，推进招标投标法修订，运用人工智能开展招标文件合规检测。</p><p>将支持中小民营企业参与招投标纳入国有企业社会责任考核，推动民营经济保障从“放开准入”迈向“机会公平”。针对民营企业反映集中的执法标准不一等痛点，明确提出要制定实施市场监督管理行政处罚裁量规定，推进执法标准跨区域衔接，为民营企业发展创造稳定可预期的法治环境。</p>
   <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTI245PJs7WthlKNj1a7IGK261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
 </article><article class="card" id="n8">
   <div class="no" style="background:#7b9a58">08</div>
-  <h3><span class="tag">科技</span>神舟二十四号载人飞行任务满一个月 多项科学实验高效推进<span class="dur">约1:43</span></h3>
+  <h3><span class="tag" style="background:#6d4cc4">科技</span>神舟二十四号载人飞行任务满一个月 多项科学实验高效推进<span class="dur">约1:43</span></h3>
   <p style="clear:both">12月25日，航天员汤洪波、武毅进驻中国空间站已满30天，航天员朱杨柱正在执行我国首次一年期在轨驻留试验，目前空间站各项工作进展顺利，多项科学实验和试验正高效推进。神舟二十四号任务期间计划开展90项实验和试验，其中首次在中国空间站开展的蓝藻、藜麦等4项中巴合作科学实验进展顺利，首批样品已随神舟二十三号飞船返回地球。</p><p>入驻以来，航天员完成了首次医疗救护在轨训练和全系统压力应急演练，提升应急处置与天地协同能力；在空间微重力物理科学领域，空间材料科学、微重力流体与热物理微重力燃烧科学等实验项目按计划稳步推进。截至今天，航天员朱杨柱连续驻留时间已达215天，打破了此前由神舟二十一号乘组保持的中国航天员连续210天在轨时长纪录，这也是空间科学研究取得的又一进步。</p>
   <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTIh6QEEgYZgqW1BrmUOhBd261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
 </article><article class="card" id="n9">
   <div class="no" style="background:#5c8e95">09</div>
-  <h3><span class="tag">基层</span>【党旗在基层一线高高飘扬】冰雪橙园里的抢收接力<span class="dur">约1:43</span></h3>
+  <h3><span class="tag" style="background:#5b7c22">基层</span>【党旗在基层一线高高飘扬】冰雪橙园里的抢收接力<span class="dur">约1:43</span></h3>
   <p style="clear:both">近日，我国中东部部分地区出现大范围雨雪冰冻天气，在湖北秭归县，丰收在望的橙园被突然袭来的冰雪覆盖。当地农村基层党组织迅速带领党员群众，形成采摘、运送、销售的脐橙抢收接力。12月16日下午，记者赶到秭归县两河口镇太坪村。这里方圆13公里的山坳种植着5000多亩脐橙，一年能带来800万元的收入。</p><p>眼下，“九月红”这个品种正处于采摘期，水分大，特别不扛冻。眼瞅着果子可能烂在地里，果农急得不得了。根据天气预报，村党总支赶紧做应急安排。橙园里，村党总支书记王永平正带着大伙一边清雪，一边采摘。村里16名有劳动能力的党员率先组成突击队，一些流动党员也从县城赶了回来，一起组织果农和村民分区分片抢收。</p><p>有的负责采摘，有的给来不及采摘的果树除雪，减缓脐橙的受冻程度。采摘力量壮大了，但是果园分散，山路湿滑。摘下来的橙子要快速运下山成了大问题。听闻这个消息，在外务工的预备党员邓仕明带着自己的无人机团队连夜赶回了村子。寒气逼人的大山里，数百人的采摘队伍，一筐筐金黄色的脐橙，8台无人机，大家分工协作，一干就是十几个小时。</p><p>平时，脐橙都是一边采摘一边销售，这次大面积采摘下来，销售怎么办？这几天，驻村第一书记朱兵的电话就没断过，他想尽办法，一边找市场，一边找冷库。面对这次极端天气，秭归县共组建了360多支党员突击队，助力果农及时抢销脐橙4万多吨，有力保障了村民收入。</p>
   <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTINvSiIWZJSgwtRbAesWGO261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
 </article><article class="card" id="n10">
   <div class="no" style="background:#5f7fae">10</div>
-  <h3><span class="tag">时政</span>国务院新闻办举行“新征程上的奋斗者”中外记者见面会<span class="dur">约1:43</span></h3>
+  <h3><span class="tag" style="background:#b23a2e">时政</span>国务院新闻办举行“新征程上的奋斗者”中外记者见面会<span class="dur">约1:43</span></h3>
   <p style="clear:both">五位全国关心下一代“最美五老”代表围绕“贡献‘五老’力量培育时代新人”主题与中外记者见面交流，分享各自在青少年红色教育、科技教育、普法帮教等多个领域，关爱下一代健康成长成才的暖心故事。展现了新时代老干部、老战士、老专家、老教师、老模范等“五老”离岗不离党、退休不褪色的昂扬风采，生动诠释了“忠诚敬业、关爱后代、务实创新、无私奉献”的“五老”精神。</p>
   <p class="src">来源：<a href="https://news.cctv.com/2026/12/25/ARTIPk2a1MxQu36WdpeGjqO2261225.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
 </article>
 
 <article class="card" id="n11">
   <div class="no" style="background:#7e6fa6">11</div>
-  <h3><span class="tag">国际</span>俄乌阶段性停火首日局势总体平稳 俄罗斯扩大禁止入境名单以回应欧盟制裁<span class="dur">约1:43</span></h3>
+  <h3><span class="tag" style="background:#4f6478">国际</span>俄乌阶段性停火首日局势总体平稳 俄罗斯扩大禁止入境名单以回应欧盟制裁<span class="dur">约1:43</span></h3>
   <p style="clear:both">俄乌阶段性停火首日局势总体平稳 俄罗斯扩大禁止入境名单以回应欧盟制裁。</p>
   <p class="src">来源：<a href="https://tv.cctv.com/2026/12/25/VIDEOz4DnGFFpVgHnjlLUJL0261225.shtml" target="_blank" rel="noopener">央视网·完整版回看</a></p>
 </article>
@@ -171,7 +179,7 @@ footer{margin-top:30px;font-size:12.5px;color:var(--muted);border-top:1px solid 
 
 <footer>
   本日报由自动化整理生成，内容来源：央视网（CCTV）《新闻联播》官方页面及新华社、人民网等公开报道；时长为按节目画面估算的近似值；仅作个人学习参考。<br>
-  日期：2026年12月25日 · 生成时间：2026-12-27 15:47（北京时间）
+  日期：2026年12月25日 · 生成时间：2026-12-27 15:52（北京时间）
 </footer>
 </div>
 <script src="../assets/calendar.js" defer></script>
