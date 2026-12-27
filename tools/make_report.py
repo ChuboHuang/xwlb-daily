@@ -9,6 +9,26 @@ OUT_DIR.mkdir(parents=True, exist_ok=True)
 CSS = (ART / 'report.css').read_text(encoding='utf-8')
 
 def esc(s): return _h.escape(str(s), quote=True)
+# 分类标签配色：不同主题使用不同颜色，便于一眼区分
+TAG_COLORS = {
+    '时政': '#b23a2e',
+    '党建': '#9c2a54',
+    '政策': '#a06a16',
+    '经济': '#1f7f6e',
+    '民生': '#2e6fbd',
+    '科技': '#6d4cc4',
+    '基层': '#5b7c22',
+    '国际': '#4f6478',
+    '快讯': '#b5651d',
+    '文化': '#b0526b',
+    '会议': '#7a5c3e',
+}
+
+
+def tcol(tag):
+    return TAG_COLORS.get(str(tag).strip(), '#b5651d')
+
+
 def link(u, l=None): return f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(l or u)}</a>'
 def mmss(s):
     m, ss = divmod(int(s), 60); return f'{m}:{ss:02d}'
@@ -44,7 +64,7 @@ def render(date_cn, weekday_cn, brief_url, data):
         src = ' · '.join(link(u, l) for l, u in it['src'])
         cards += f'''<article class="card" id="n{i}">
   <div class="no" style="background:{esc(it.get('color', '#8c1d18'))}">{i:02d}</div>
-  <h3><span class="tag">{esc(it['tag'])}</span>{esc(it['t'])}<span class="dur">约{mmss(it['dur'])}</span></h3>
+  <h3><span class="tag" style="background:{tcol(it['tag'])}">{esc(it['tag'])}</span>{esc(it['t'])}<span class="dur">约{mmss(it['dur'])}</span></h3>
   {body_html(it['p'])}
   <p class="src">来源：{src}</p>
 </article>'''
@@ -57,7 +77,7 @@ def render(date_cn, weekday_cn, brief_url, data):
     IN_NO = len(TOP) + 1
     intl_card = f'''<article class="card" id="n{IN_NO}">
   <div class="no" style="background:{esc(INTL.get('color', '#8c1d18'))}">{IN_NO:02d}</div>
-  <h3><span class="tag">{esc(INTL['tag'])}</span>{esc(INTL['t'])}<span class="dur">约{mmss(INTL['dur'])}</span></h3>
+  <h3><span class="tag" style="background:{tcol(INTL['tag'])}">{esc(INTL['tag'])}</span>{esc(INTL['t'])}<span class="dur">约{mmss(INTL['dur'])}</span></h3>
   {body_html(INTL['p'])}
   <p class="src">来源：{intl_src}</p>
 </article>'''
@@ -65,7 +85,7 @@ def render(date_cn, weekday_cn, brief_url, data):
         xsrc = ' · '.join(link(u, l) for l, u in x['src'])
         intl_card += f'''<article class="card" id="n{IN_NO + j - 1}">
   <div class="no" style="background:{esc(x.get('color', '#8c1d18'))}">{IN_NO + j - 1:02d}</div>
-  <h3><span class="tag">{esc(x['tag'])}</span>{esc(x['t'])}<span class="dur">约{mmss(x['dur'])}</span></h3>
+  <h3><span class="tag" style="background:{tcol(x['tag'])}">{esc(x['tag'])}</span>{esc(x['t'])}<span class="dur">约{mmss(x['dur'])}</span></h3>
   {body_html(x['p'])}
   <p class="src">来源：{xsrc}</p>
 </article>'''
@@ -77,21 +97,27 @@ def render(date_cn, weekday_cn, brief_url, data):
     if focus:
         stats_html = ''.join(
             f'<div class="stat"><div class="stat-h"><i class="dot" style="background:{esc(x["color"])}">{x["no"]:02d}</i>'
-            f'<em class="tag">{esc(x["tag"])}</em><b>{esc(x["title"])}</b></div>'
+            f'<em class="tag" style="background:{tcol(x["tag"])}">{esc(x["tag"])}</em><b>{esc(x["title"])}</b></div>'
             f'<p class="stat-p">{esc(x["text"])}</p></div>' for x in focus)
     else:
         stats_html = ''.join(f'<div class="stat"><b>{esc(b)}</b><span>{esc(s)}</span></div>' for b, s in STATS)
 
-    # 导航条目统一为“每条一行”，不再混用行内排列与 <br>
-    toc = ['<a href="#summary">速览</a>', '<a href="#hero">头条</a>', '<a href="#n1">重点条目</a>']
+    # 头部主入口：三条导航同一行、大字号、各自配色
+    main_nav = ('<nav class="navmain">'
+                '<a class="nv-sum" href="#summary">速览</a>'
+                '<a class="nv-hero" href="#hero">头条</a>'
+                '<a class="nv-top" href="#n1">重点条目</a>'
+                '</nav>')
+    # 编号条目：回到头部下方原来的位置，每条一行
+    toc = []
     for i, it in enumerate(TOP, 1):
-        toc.append(f'<a href="#n{i}">{i:02d} <em class="tg">{esc(it["tag"])}</em> {esc(it["short_toc"])}</a>')
+        toc.append(f'<a href="#n{i}">{i:02d} <em class="tg" style="background:{tcol(it["tag"])}">{esc(it["tag"])}</em> {esc(it["short_toc"])}</a>')
     in_no = len(TOP) + 1
-    toc.append(f'<a href="#n{in_no}">{in_no:02d} <em class="tg">{esc(INTL["tag"])}</em> {esc(INTL.get("short_toc", INTL["short"]))}</a>')
+    toc.append(f'<a href="#n{in_no}">{in_no:02d} <em class="tg" style="background:{tcol(INTL["tag"])}">{esc(INTL["tag"])}</em> {esc(INTL.get("short_toc", INTL["short"]))}</a>')
     for j, x in enumerate(INTL_MORE, 1):
-        toc.append(f'<a href="#n{in_no + j}">{in_no + j:02d} <em class="tg">{esc(x["tag"])}</em> {esc(x["short_toc"])}</a>')
-    toc.append(f'<a href="#fast-dom">{in_no + len(INTL_MORE) + 1:02d} <em class="tg">快讯</em> 国内联播快讯</a>')
-    toc.append(f'<a href="#fast-intl">{in_no + len(INTL_MORE) + 2:02d} <em class="tg">快讯</em> 国际联播快讯</a>')
+        toc.append(f'<a href="#n{in_no + j}">{in_no + j:02d} <em class="tg" style="background:{tcol(x["tag"])}">{esc(x["tag"])}</em> {esc(x["short_toc"])}</a>')
+    toc.append(f'<a href="#fast-dom">{in_no + len(INTL_MORE) + 1:02d} <em class="tg" style="background:{tcol("快讯")}">快讯</em> 国内联播快讯</a>')
+    toc.append(f'<a href="#fast-intl">{in_no + len(INTL_MORE) + 2:02d} <em class="tg" style="background:{tcol("快讯")}">快讯</em> 国际联播快讯</a>')
     toc = ''.join(toc)
 
     lead = TOP[0]
@@ -109,7 +135,7 @@ def render(date_cn, weekday_cn, brief_url, data):
     sitems = data.get('SUMMARY_ITEMS')
     if sitems:
         summary_html = '<div class="sum-list">' + ''.join(
-            f'<div class="sum-item"><span class="sum-no">{esc(x["no"])}</span><span class="tag">{esc(x["tag"])}</span>'
+            f'<div class="sum-item"><span class="sum-no">{esc(x["no"])}</span><span class="tag" style="background:{tcol(x["tag"])}">{esc(x["tag"])}</span>'
             f'<p><b>{esc(x["short"])}</b>{esc(x["rest"])}</p></div>' for x in sitems) + '</div>'
     else:
         summary_html = ''.join(f'<p style="margin:6px 0">{esc(x)}</p>' for x in data['SUMMARY'])
@@ -133,8 +159,10 @@ def render(date_cn, weekday_cn, brief_url, data):
     <span class="chip">完整版：{link(brief_url, '央视网回看')}</span>
     <span class="chip">重点条目：{len(TOP) + (0 if INTLC is None else 1) + len(INTL_MORE) + len(FAST_DOM) + len(FAST_INTL)} 条（含快讯 {len(FAST_DOM) + len(FAST_INTL)} 条）</span>
   </div>
-  <nav class="toc">{toc}</nav>
+  {main_nav}
 </header>
+
+<nav class="toc">{toc}</nav>
 
 <section id="summary">
   <h2>今日速览</h2>
