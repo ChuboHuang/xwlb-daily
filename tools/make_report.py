@@ -82,15 +82,16 @@ def render(date_cn, weekday_cn, brief_url, data):
     else:
         stats_html = ''.join(f'<div class="stat"><b>{esc(b)}</b><span>{esc(s)}</span></div>' for b, s in STATS)
 
+    # 导航条目统一为“每条一行”，不再混用行内排列与 <br>
     toc = ['<a href="#summary">速览</a>', '<a href="#hero">头条</a>', '<a href="#n1">重点条目</a>']
     for i, it in enumerate(TOP, 1):
         toc.append(f'<a href="#n{i}">{i:02d} <em class="tg">{esc(it["tag"])}</em> {esc(it["short_toc"])}</a>')
     in_no = len(TOP) + 1
-    toc.append(f'<br><a href="#n{in_no}">{in_no:02d} <em class="tg">{esc(INTL["tag"])}</em> {esc(INTL.get("short_toc", INTL["short"]))}</a>')
+    toc.append(f'<a href="#n{in_no}">{in_no:02d} <em class="tg">{esc(INTL["tag"])}</em> {esc(INTL.get("short_toc", INTL["short"]))}</a>')
     for j, x in enumerate(INTL_MORE, 1):
-        toc.append(f'<br><a href="#n{in_no + j}">{in_no + j:02d} <em class="tg">{esc(x["tag"])}</em> {esc(x["short_toc"])}</a>')
-    toc.append(f'<br><a href="#fast-dom">{in_no + len(INTL_MORE) + 1:02d} 国内联播快讯</a>')
-    toc.append(f'<br><a href="#fast-intl">{in_no + len(INTL_MORE) + 2:02d} 国际联播快讯</a>')
+        toc.append(f'<a href="#n{in_no + j}">{in_no + j:02d} <em class="tg">{esc(x["tag"])}</em> {esc(x["short_toc"])}</a>')
+    toc.append(f'<a href="#fast-dom">{in_no + len(INTL_MORE) + 1:02d} <em class="tg">快讯</em> 国内联播快讯</a>')
+    toc.append(f'<a href="#fast-intl">{in_no + len(INTL_MORE) + 2:02d} <em class="tg">快讯</em> 国际联播快讯</a>')
     toc = ''.join(toc)
 
     lead = TOP[0]
@@ -132,9 +133,8 @@ def render(date_cn, weekday_cn, brief_url, data):
     <span class="chip">完整版：{link(brief_url, '央视网回看')}</span>
     <span class="chip">重点条目：{len(TOP) + (0 if INTLC is None else 1) + len(INTL_MORE) + len(FAST_DOM) + len(FAST_INTL)} 条（含快讯 {len(FAST_DOM) + len(FAST_INTL)} 条）</span>
   </div>
+  <nav class="toc">{toc}</nav>
 </header>
-
-<nav class="toc">{toc}</nav>
 
 <section id="summary">
   <h2>今日速览</h2>
