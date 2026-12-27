@@ -1,0 +1,49 @@
+name: Daily XWLB Report
+
+on:
+  schedule:
+    # 每天 00:20 UTC = 北京时间 08:20，生成前一天《新闻联播》日报并发布
+    - cron: '20 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-xwlb
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate yesterday report (fallback to recent days)
+        id: gen
+        env:
+          XWLB_OUT_DIR: ${{ runner.temp }}/xwlb
+          XWLB_AUTOPUBLISH: '0'
+        run: |
+          mkdir -p "$XWLB_OUT_DIR"
+          for back in 1 2 3 4; do
+            day=$(TZ=Asia/Shanghai date -d "-$back day" +%F)
+            echo "trying $day ..."
+            if python3 tools/auto_report.py "$day" --no-publish; then
+              echo "date=$day" >> "$GITHUB_OUTPUT"
+              break
+            fi
+          done
+          test -n "${{ steps.gen.outputs.date }}"
+
+      - name: Publish to GitHub Pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          XWLB_OUT_DIR: ${{ runner.temp }}/xwlb
+        run: python3 tools/publish.py --dir "$XWLB_OUT_DIR"
