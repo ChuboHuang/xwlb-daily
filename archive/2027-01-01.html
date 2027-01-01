@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《新闻联播》日报 · 2027年1月1日</title>
+<style>:root{--bg:#f6f2ec;--fg:#1d2126;--card:#fff;--muted:#6d727a;--line:#e3dcd1;--accent:#8c1d18;--accent2:#b5651d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.8 -apple-system,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:26px 18px 64px}
+header.top{background:linear-gradient(130deg,#6f1414 0%,#9a2e22 55%,#c06a35 100%);color:#fff;border-radius:18px;padding:26px 28px 22px;position:relative;overflow:hidden}
+header.top::after{content:"新闻联播";position:absolute;right:-10px;bottom:-46px;font-size:120px;font-weight:900;letter-spacing:6px;opacity:.09;white-space:nowrap}
+.kicker{font-size:12px;letter-spacing:3px;opacity:.85}
+h1{font-size:31px;margin:4px 0 2px;letter-spacing:1px}
+.sub{opacity:.92;font-size:14px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;position:relative;z-index:1}
+.chip{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);padding:3px 12px;border-radius:999px;font-size:13px}
+.chip a{color:#fff;text-decoration:none;border-bottom:1px dashed rgba(255,255,255,.6)}
+header.top{margin-bottom:10px}
+.navmain{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px;position:relative;z-index:1}
+.navmain a{display:inline-flex;align-items:center;font-size:17px;font-weight:700;letter-spacing:2px;line-height:1.35;text-decoration:none;border-radius:999px;padding:7px 22px;box-shadow:0 2px 6px rgba(0,0,0,.16);transition:transform .15s,box-shadow .15s}
+.navmain a:hover{transform:translateY(-1px);box-shadow:0 4px 10px rgba(0,0,0,.22)}
+.navmain a.nv-sum{background:#f7c96b;color:#5c2a10}
+.navmain a.nv-hero{background:#fff;color:#9a2e22}
+.navmain a.nv-top{background:#2f7d78;color:#fff}
+nav.toc{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:2px 0 4px}
+nav.toc a{display:inline-flex;align-items:center;gap:5px;font-size:13.5px;line-height:1.5;text-decoration:none;color:#5a4034;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+nav.toc a em.tg{font-style:normal;font-weight:600;color:#fff;background:var(--accent2);border-radius:3px;padding:0 5px;font-size:11px;line-height:1.7;margin:0}
+nav.toc a:hover{border-color:var(--accent2);color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:14px 0}
+h2{font-size:20px;margin:26px 0 10px;padding-left:12px;border-left:5px solid var(--accent);letter-spacing:.5px}
+.card .no{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:15px;align-items:center;justify-content:center;float:left;margin:4px 14px 6px 0}
+.card h3{font-size:17.5px;margin:2px 0 6px;line-height:1.55;font-weight:700}
+.card h3 .tag{display:inline-block;font-size:12px;font-weight:600;color:#fff;background:var(--accent2);border-radius:4px;padding:0 7px;margin-right:8px;vertical-align:2px;line-height:1.7}
+.card h3 .dur{font-size:12px;color:var(--muted);font-weight:400;margin-left:10px;white-space:nowrap}
+.card p{margin:4px 0 6px;color:#2a2e34;text-align:justify}
+.src{font-size:12.5px;color:var(--muted)}
+.src a{color:#8a4b2a;text-decoration:none;border-bottom:1px dotted #c9a58f}
+.src a:hover{color:var(--accent)}
+.bar{display:flex;width:100%;height:54px;border-radius:10px;overflow:hidden;border:1px solid #d9cfc2;margin:8px 0 6px}
+.bar .seg{display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;font-size:11.5px;line-height:1.3;overflow:hidden;padding:0 2px;border-right:1px solid rgba(255,255,255,.35);text-align:center}
+.bar .seg b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.bar .seg i{font-style:normal;opacity:.85;font-size:10.5px}
+.cap{font-size:12.5px;color:var(--muted);margin:2px 0 4px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:24px}
+.hero .lead{padding:20px 22px;background:linear-gradient(150deg,#8b1e1e,#a63d2c);color:#fff;border-radius:14px}
+.lead h3{font-size:19px;margin:8px 0 6px;line-height:1.55}
+.lead p{margin:6px 0;opacity:.95}
+.lead .src{color:#f1d6c8}
+.lead .src a{color:#ffd9c2;border-bottom-color:rgba(255,255,255,.4)}
+.stats{display:flex;flex-direction:column;gap:8px}
+.stat{flex:1;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center}
+.stat-h{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.stat .dot{flex:0 0 auto;display:inline-flex;width:22px;height:22px;border-radius:50%;color:#fff;font-style:normal;font-weight:700;font-size:11px;align-items:center;justify-content:center}
+.stat .tag{flex:0 0 auto;font-style:normal;font-size:11px;font-weight:600;color:#fff;background:var(--accent2);border-radius:4px;padding:0 6px;line-height:1.65}
+.stat b{font-size:15px;color:var(--accent);line-height:1.45;font-weight:700}
+.stat .stat-p{margin:3px 0 0;font-size:12.5px;color:#4a4f57;line-height:1.62;text-align:justify}
+.stat>span{font-size:13px;color:var(--muted)}
+.fast{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:14px 0}
+.fast h3{margin:0 0 8px;font-size:16px;color:var(--accent2)}
+.fast ul{margin:0;padding:0;list-style:none}
+.fast li{padding:9px 0 9px 20px;border-top:1px dashed var(--line);position:relative}
+.fast li:first-child{border-top:0}
+.fast li::before{content:"";position:absolute;left:2px;top:16px;width:8px;height:8px;background:var(--accent2);border-radius:2px;transform:rotate(45deg)}
+.fast li b{font-size:15.5px}
+.fast li p{margin:2px 0 0;color:#353a41;font-size:14px}
+footer{margin-top:30px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.bar{height:48px}.bar .seg b{font-size:0}.bar .seg i{font-size:11px}nav.toc a{font-size:12.5px;padding:4px 10px}.navmain a{font-size:15.5px;padding:6px 18px}}
+@media print{body{background:#fff}nav.toc{display:none}}
+
+.sum-list{display:flex;flex-direction:column;gap:7px}
+.sum-item{display:flex;align-items:flex-start;gap:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 13px;font-size:14.5px;line-height:1.7}
+.sum-no{flex:0 0 20px;display:inline-flex;align-items:center;justify-content:flex-end;height:24px;font-weight:700;color:var(--accent);font-size:13.5px}
+.sum-item .tag{flex:0 0 auto;display:inline-flex;align-items:center;height:24px;font-size:11.5px;font-weight:600;color:#fff;background:var(--accent2);border-radius:4px;padding:0 7px;line-height:1}
+.sum-item p{margin:0;flex:1;text-align:justify;color:#2a2e34}
+.sum-item p b{font-weight:600}
+@media(max-width:720px){.sum-item{align-items:flex-start;flex-wrap:wrap}.sum-item p{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="kicker">CCTV《新闻联播》 · 每日整理</div>
+  <h1>2027年1月1日 星期五 新闻联播</h1>
+  <div class="sub">整理内容：当期《新闻联播》20270101 19:00（CCTV-1/13），共12条主要内容（含国内、国际联播快讯）。</div>
+  <div class="meta">
+    <span class="chip">播出：19:00（CCTV-1/13）</span>
+    <span class="chip">完整版：<a href="https://tv.cctv.com/2027/01/01/VIDEKW6pE1xVbwydbRDgmjs3270101.shtml" target="_blank" rel="noopener">央视网回看</a></span>
+    <span class="chip">重点条目：17 条（含快讯 7 条）</span>
+  </div>
+  <nav class="navmain"><a class="nv-sum" href="#summary">速览</a><a class="nv-hero" href="#hero">头条</a><a class="nv-top" href="#n1">重点条目</a></nav>
+</header>
+
+<nav class="toc"><a href="#n1">01 <em class="tg" style="background:#b23a2e">时政</em> 《求是》杂志发表习近平总书记重要</a><a href="#n2">02 <em class="tg" style="background:#b23a2e">时政</em> 习近平向瑞士新任联邦主席致贺电</a><a href="#n3">03 <em class="tg" style="background:#9c2a54">党建</em> 团结一心拼搏进取</a><a href="#n4">04 <em class="tg" style="background:#2e6fbd">民生</em> 央视快评：积聚奋发向上的力量</a><a href="#n5">05 <em class="tg" style="background:#1f7f6e">经济</em> 加强国际传播能力建设</a><a href="#n6">06 <em class="tg" style="background:#a06a16">政策</em> 电视专题片《续写中国奇迹新篇章—</a><a href="#n7">07 <em class="tg" style="background:#a06a16">政策</em> 北京天安门广场隆重举行2027年</a><a href="#n8">08 <em class="tg" style="background:#6d4cc4">科技</em> 天南地北迎新年 喜气洋洋庆元旦</a><a href="#n9">09 <em class="tg" style="background:#4f6478">国际</em> 立己达人美美与共</a><a href="#n10">10 <em class="tg" style="background:#4f6478">国际</em> 神州万象。</a><a href="#fast-dom">11 <em class="tg" style="background:#b5651d">快讯</em> 国内联播快讯</a><a href="#fast-intl">12 <em class="tg" style="background:#b5651d">快讯</em> 国际联播快讯</a></nav>
+
+<section id="summary">
+  <h2>今日速览</h2>
+  <div class="sum-list"><div class="sum-item"><span class="sum-no">1</span><span class="tag" style="background:#b23a2e">时政</span><p><b>《求是》杂志发表习近平总书记重要</b>：2027年1月1日出版的第1期《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《深入学习贯彻党的二十届五中全会精神》。</p></div><div class="sum-item"><span class="sum-no">2</span><span class="tag" style="background:#b23a2e">时政</span><p><b>习近平向瑞士新任联邦主席致贺电</b>：1月1日，国家主席习近平向瑞士新任联邦主席卡西斯致贺电，祝贺他就任瑞士联邦主席。</p></div><div class="sum-item"><span class="sum-no">3</span><span class="tag" style="background:#9c2a54">党建</span><p><b>团结一心拼搏进取</b>：新年前夕，习近平主席发表二〇二七年新年贺词，回顾过去一年的不平凡历程，深情点赞“千万奋斗者的奉献”，激励全国各族人民团结一心、拼搏进取，走好新的长征路。</p></div><div class="sum-item"><span class="sum-no">4</span><span class="tag" style="background:#2e6fbd">民生</span><p><b></b>央视快评：积聚奋发向上的力量 成就每个人的荣光和梦想。</p></div><div class="sum-item"><span class="sum-no">5</span><span class="tag" style="background:#1f7f6e">经济</span><p><b>加强国际传播能力建设</b>：中国国际电视台（CGTN）开播10周年之际，习近平总书记致信祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候，并对加强国际传播能力建设提出殷切期望。</p></div><div class="sum-item"><span class="sum-no">6</span><span class="tag" style="background:#a06a16">政策</span><p><b>电视专题片《续写中国奇迹新篇章—</b>：由中央广播电视总台制作的电视专题片《续写中国奇迹新篇章——习近平总书记2026年治国理政纪实》将于今晚（1月1日）在总台央视新闻频道播出。</p></div><div class="sum-item"><span class="sum-no">7</span><span class="tag" style="background:#a06a16">政策</span><p><b>北京天安门广场隆重举行2027年</b>：今天（1月1日）清晨，首都北京天安门广场隆重举行升国旗仪式，现场群众满怀憧憬，向伟大祖国送上新年祝福。</p></div><div class="sum-item"><span class="sum-no">8</span><span class="tag" style="background:#6d4cc4">科技</span><p><b>天南地北迎新年 喜气洋洋庆元旦</b>：元旦假期，各地开展丰富多彩的活动，迎接新年的到来。</p></div><div class="sum-item"><span class="sum-no">9</span><span class="tag" style="background:#4f6478">国际</span><p><b>立己达人美美与共</b>：国际人士表示，习近平主席发表的二〇二七年新年贺词向世界传递出开放、合作、共赢的积极信号，彰显中国持续推动全球共同发展繁荣的大国担当。</p></div><div class="sum-item"><span class="sum-no">10</span><span class="tag" style="background:#4f6478">国际</span><p><b></b>神州万象。</p></div><div class="sum-item"><span class="sum-no">11</span><span class="tag" style="background:#b5651d">快讯</span><p><b>国内联播快讯</b>：5条：第四次全国农业普查登记工作全面展开；个人消费贷款可继续享受财政贴息；全国统一军人家属证今天起正式启用；第33届世界大学生冬季运动会火炬传递举行；2026年约12亿人次走进电影院。</p></div><div class="sum-item"><span class="sum-no">12</span><span class="tag" style="background:#b5651d">快讯</span><p><b>国际联播快讯</b>：2条：伊朗称已准备好果断回应任何侵略；古巴领导人：古美对话应以平等为基础。</p></div></div>
+</section>
+
+<div class="hero" id="hero">
+  <div class="lead">
+    <div style="font-size:12px;letter-spacing:3px;opacity:.85">头 条 聚 焦</div>
+    <h3>《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》</h3>
+    <p>2027年1月1日出版的第1期《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《深入学习贯彻党的二十届五中全会精神》。文章指出，治国必先治党、治党务必从严、党强才能国强。我们党要长期执政，团结带领全国各族人民顺利推进中国式现代化，完成强国建设、民族复兴伟业，如果不正视党的建设面临的突出问题、以严实举措把党治理好建设强，那就不可能做到。持之以恒推进全面从严治党反映了全党的共同意志和全国人民的共同期盼，是势之必然的战略抉择，而决不是权宜之计，全党同志特别是各级领导干部务必想得深、悟得透、谋得远。文章强调要进一步提高对持之以恒推进全面从严治党重要性紧迫性的认识，并对一些需要引起重视的问题旗帜鲜明地作出回答。针对“全面从严治党抓得这么紧为什么腐败问题还这么多”的问题，文章指出，党的十八大以来，管党治党不可谓不严，惩治腐败力度不可谓不大，但至今仍有不少干部被查处，这主要说明两点：一是我们党反腐败能力在提升、成效很显著；二是反腐败斗争形势……</p>
+    <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDEAg7KHN0K52qmspBkZJ1m270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+  </div>
+  <div class="stats"><div class="stat"><div class="stat-h"><i class="dot" style="background:#b63b2a">02</i><em class="tag" style="background:#b23a2e">时政</em><b>习近平向瑞士新任联邦主席致贺电</b></div><p class="stat-p">1月1日，国家主席习近平向瑞士新任联邦主席卡西斯致贺电，祝贺他就任瑞士联邦主席。</p></div><div class="stat"><div class="stat-h"><i class="dot" style="background:#c8743a">03</i><em class="tag" style="background:#9c2a54">党建</em><b>团结一心拼搏进取</b></div><p class="stat-p">新年前夕，习近平主席发表二〇二七年新年贺词，回顾过去一年的不平凡历程，深情点赞“千万奋斗者的奉献”，激励全国各族人民团结一心、拼搏进取，走好新的长征路。</p></div><div class="stat"><div class="stat-h"><i class="dot" style="background:#d78b3f">04</i><em class="tag" style="background:#2e6fbd">民生</em><b>央视快评：积聚奋发向上的力量</b></div><p class="stat-p">央视快评：积聚奋发向上的力量 成就每个人的荣光和梦想。</p></div><div class="stat"><div class="stat-h"><i class="dot" style="background:#c7a23c">05</i><em class="tag" style="background:#1f7f6e">经济</em><b>加强国际传播能力建设</b></div><p class="stat-p">中国国际电视台（CGTN）开播10周年之际，习近平总书记致信祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候，并对加强国际传播能力建设提出殷切期望。</p></div></div>
+</div>
+
+<h2 id="top">重点条目</h2>
+<article class="card" id="n1">
+  <div class="no" style="background:#9a2e22">01</div>
+  <h3><span class="tag" style="background:#b23a2e">时政</span>《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》<span class="dur">约9:19</span></h3>
+  <p style="clear:both">2027年1月1日出版的第1期《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《深入学习贯彻党的二十届五中全会精神》。文章指出，治国必先治党、治党务必从严、党强才能国强。我们党要长期执政，团结带领全国各族人民顺利推进中国式现代化，完成强国建设、民族复兴伟业，如果不正视党的建设面临的突出问题、以严实举措把党治理好建设强，那就不可能做到。</p><p>持之以恒推进全面从严治党反映了全党的共同意志和全国人民的共同期盼，是势之必然的战略抉择，而决不是权宜之计，全党同志特别是各级领导干部务必想得深、悟得透、谋得远。文章强调要进一步提高对持之以恒推进全面从严治党重要性紧迫性的认识，并对一些需要引起重视的问题旗帜鲜明地作出回答。</p><p>针对“全面从严治党抓得这么紧为什么腐败问题还这么多”的问题，文章指出，党的十八大以来，管党治党不可谓不严，惩治腐败力度不可谓不大，但至今仍有不少干部被查处，这主要说明两点：一是我们党反腐败能力在提升、成效很显著；二是反腐败斗争形势严峻复杂，清除存量、遏制增量必须持续努力、久久为功。</p><p>反腐败斗争永远在路上，没有休止符。只要坚持不懈抓，就一定能一步步实现海晏河清。针对“全面从严治党是挫伤了干部积极性还是从根本上激发了干部积极性”的问题，文章指出，全面从严治党挫伤干部积极性的说法是站不住脚的。全面从严治党束缚的不是干部干事创业的手脚，而是乱伸乱动的手脚。</p><p>全面从严治党的制度规矩既是“紧箍咒”，也是“护身符”。对腐败变质的干部进行严惩，也是对好干部的激励和保护。干部的积极性如果要靠放松约束、满足私利来激发，那就害莫大焉！针对“全面从严治党是妨碍了经济社会发展还是保障和促进了经济社会发展”的问题，文章指出，党的十八大以来党和国家事业取得历史性成就、发生历史性变革，全面从严治党发挥了根本保障作用，“妨碍发展论”显然与事实不符。</p><p>全面从严治党是扶正祛邪、清淤除障、纠偏治乱，坚决整治一切不正之风和腐败现象，保护的是公平竞争的市场环境，激发的是干事创业的正能量，阻止的是将不法利益掺杂其中、损害人民根本利益的有害经济行为。针对“全面从严治党是损害了党的形象还是提升了党的形象”的问题，文章指出，全面从严治党是否损害党的形象，人民群众最有发言权。</p><p>我们党的形象不是自我包装、自我美化出来的，而是在立党为公、执政为民的长期实践中树立起来的，是在不断坚持真理、修正错误中得到提升的。</p>
+  <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDEAg7KHN0K52qmspBkZJ1m270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+</article><article class="card" id="n2">
+  <div class="no" style="background:#b63b2a">02</div>
+  <h3><span class="tag" style="background:#b23a2e">时政</span>习近平向瑞士新任联邦主席致贺电<span class="dur">约1:54</span></h3>
+  <p style="clear:both">1月1日，国家主席习近平向瑞士新任联邦主席卡西斯致贺电，祝贺他就任瑞士联邦主席。习近平指出，中瑞创新战略伙伴关系历经10多年发展，始终走在中欧关系前列，成为不同大小、不同社会制度国家交往合作的典范。去年10月，双方签署自贸协定升级议定书，向国际社会发出两国支持开放自由合作的明确信号，体现了中瑞携手推进普惠包容的经济全球化的坚定立场，为国际社会提供了积极示范。</p><p>我高度重视中瑞关系发展，愿同卡西斯主席一道努力，不断筑牢政治互信，密切双多边协作，引领中瑞创新战略伙伴关系迈向更高水平，更好造福两国人民。</p>
+  <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDE10jkuEX3Xpsim01xp2la270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+</article><article class="card" id="n3">
+  <div class="no" style="background:#c8743a">03</div>
+  <h3><span class="tag" style="background:#9c2a54">党建</span>团结一心拼搏进取 走好新的长征路——习近平主席二〇二七年新年贺词引发热烈反响<span class="dur">约1:54</span></h3>
+  <p style="clear:both">新年前夕，习近平主席发表二〇二七年新年贺词，回顾过去一年的不平凡历程，深情点赞“千万奋斗者的奉献”，激励全国各族人民团结一心、拼搏进取，走好新的长征路。广大干部群众表示，新征程上，要更加紧密地团结在以习近平同志为核心的党中央周围，扎扎实实做好各项工作，奋力将中国式现代化宏伟蓝图变成美好现实。</p><p>时序流转，岁华新至。习近平主席在北京向大家致以美好的祝福。习主席的真挚问候、美好祝福通过荧屏、电波、网络传遍大江南北。殷殷嘱托温暖人心、催人奋进。过去的一年，我们锚定目标、稳扎稳打，实现“十五五”良好开局。习主席在贺词中说，高质量发展向新向优，城乡面貌发生可喜变化，人民生活水平有了新提高。</p><p>新征程上的每一步，都凝结着大家辛勤的付出。人间烟火里的温情，千万奋斗者的奉献，绘就了辞旧迎新的最美画卷。新年伊始，记者在各地看到，建设一线一派忙碌，“六张网”建设如火如荼，三峡水运新通道工程正转入主体施工阶段；乌兰察布11个算力中心正加紧施工，4000人奋战一线，建设者在岗位上奔赴2027。</p><p>过去的一年，多地遭受洪水、泥石流等自然灾害。一枝一叶总关情。习近平主席惦念着受灾群众温暖过冬。新年第一天，记者走进西藏巴青、甘肃会宁等地震灾区，记录下了灾区百姓的新年心愿。2027年，我们将迎来党的二十一大，大家表示，要团结一心、拼搏进取，扎扎实实做好各项工作，把中国式现代化不断推向前进。</p>
+  <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDElWnUiqNhkXSr9kXJqin1270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+</article><article class="card" id="n4">
+  <div class="no" style="background:#d78b3f">04</div>
+  <h3><span class="tag" style="background:#2e6fbd">民生</span>央视快评：积聚奋发向上的力量 成就每个人的荣光和梦想<span class="dur">约1:54</span></h3>
+  <p style="clear:both">央视快评：积聚奋发向上的力量 成就每个人的荣光和梦想。</p>
+  <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDEfLPdqx2lr2AOd3d37J2E270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+</article><article class="card" id="n5">
+  <div class="no" style="background:#c7a23c">05</div>
+  <h3><span class="tag" style="background:#1f7f6e">经济</span>加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响<span class="dur">约1:54</span></h3>
+  <p style="clear:both">中国国际电视台（CGTN）开播10周年之际，习近平总书记致信祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候，并对加强国际传播能力建设提出殷切期望。总书记的贺信在中央广播电视总台广大干部职工和外国专家、友人中引发热烈反响。</p><p>习近平总书记在贺信中强调，新起点上，希望你们以新时代中国特色社会主义思想为指导，践行联接中外、沟通世界的职责使命，加强国际传播能力建设，创新传播载体和方式，生动宣介中国式现代化建设成就。大家表示，一定深入学习贯彻总书记重要贺信精神，不断增强做好国际传播工作的责任感使命感。</p><p>习近平总书记在贺信中指出，要积极促进中外民心相通，展现可信、可爱、可敬的中国形象，为深化文明交流互鉴、推动构建人类命运共同体作出新贡献。大家表示，一定牢记总书记殷殷嘱托，不断深化主流媒体国际传播机制改革创新，加快推进数智化转型，进一步提升用文化同世界对话的能力。</p>
+  <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDEKmimn4EqVXnOAKPUPBuV270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+</article><article class="card" id="n6">
+  <div class="no" style="background:#a89a3e">06</div>
+  <h3><span class="tag" style="background:#a06a16">政策</span>电视专题片《续写中国奇迹新篇章——习近平总书记2026年治国理政纪实》今晚播出<span class="dur">约1:54</span></h3>
+  <p style="clear:both">由中央广播电视总台制作的电视专题片《续写中国奇迹新篇章——习近平总书记2026年治国理政纪实》将于今晚（1月1日）在总台央视新闻频道播出。该片全景展现2026年以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，推动党和国家事业取得新进展新成效，实现“十五五”良好开局。</p><p>这一年的发展历程，增强了我们应变局、开新局的志气和底气，鼓舞了全国各族人民为以中国式现代化全面推进强国建设、民族复兴伟业而不懈奋斗的决心和信心。</p>
+  <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDEIVNjnADW6ULAfSXR3L8C270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+</article><article class="card" id="n7">
+  <div class="no" style="background:#98953f">07</div>
+  <h3><span class="tag" style="background:#a06a16">政策</span>北京天安门广场隆重举行2027年元旦升国旗仪式<span class="dur">约1:54</span></h3>
+  <p style="clear:both">今天（1月1日）清晨，首都北京天安门广场隆重举行升国旗仪式，现场群众满怀憧憬，向伟大祖国送上新年祝福。</p>
+  <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDEdgUFlyVV7DvWlUT8Nelk270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+</article><article class="card" id="n8">
+  <div class="no" style="background:#7b9a58">08</div>
+  <h3><span class="tag" style="background:#6d4cc4">科技</span>天南地北迎新年 喜气洋洋庆元旦<span class="dur">约1:54</span></h3>
+  <p style="clear:both">元旦假期，各地开展丰富多彩的活动，迎接新年的到来。昨晚（12月31日），北京新年倒计时活动在大钟寺古钟博物馆和八达岭长城同步举行。零点时刻，来自首都各行各业代表共同敲响有着约600年历史的永乐大钟，1300多人齐聚八达岭长城，钟鼓齐鸣、古今辉映，共同迎接新年到来。</p><p>在天津杨柳青古镇、西站艺术中心等地标广场，实景演出、主题光影秀等轮番上演，人们置身其中，感受浓浓的节日氛围。在上海吴淞口，一场迎新烟花秀点亮长江入海口的夜空，市民游客尽享光影盛宴。跨年活动拉动文旅消费。在湖北武汉，长江大桥、黄鹤楼等重要城市地标光影流转，人声欢腾。</p><p>沿线商场、餐饮和文创店铺焕彩上新，景区、商圈还推出“跨年迎新券”等促消费举措。在江苏南京，10多家文博场馆跨年夜首次联动开放至零点，推出各具主题的沉浸式夜场活动，大家看展览、逛市集、品美食。在雪域高原青海西宁，冰雪景观、民俗融合在一起，市民游客可以在晶莹剔透的冰雪雕塑间漫步，还可以在小吃街品尝美食。</p><p>新年伊始，特色活动热闹非凡。在新疆阿勒泰，雪地赛马、叼羊等民俗活动精彩上演，游客们喝上一碗热乎乎的羊肉汤，感受不一样的少数民族风情。贵州兴义万峰林，一场千人坝坝宴开席，市民和游客围坐其间，在热气腾腾的汤锅前辞别旧岁、共庆新年。</p>
+  <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDESMGcGjTK79sO96mQOblh270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+</article>
+
+<article class="card" id="n9">
+  <div class="no" style="background:#7e6fa6">09</div>
+  <h3><span class="tag" style="background:#4f6478">国际</span>立己达人美美与共 携手同行共创未来——国际人士高度评价习近平主席二〇二七年新年贺词<span class="dur">约1:54</span></h3>
+  <p style="clear:both">国际人士表示，习近平主席发表的二〇二七年新年贺词向世界传递出开放、合作、共赢的积极信号，彰显中国持续推动全球共同发展繁荣的大国担当。国际人士表示，他们对与中国携手共创美好未来充满信心。</p>
+  <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDEiOmW76fnfplXABWNy9V7270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+</article><article class="card" id="n10">
+  <div class="no" style="background:#8a8a8a">10</div>
+  <h3><span class="tag" style="background:#4f6478">国际</span>神州万象。<span class="dur">约1:54</span></h3>
+  <p style="clear:both">神州万象。</p>
+  <p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDEQnjDROsieCJXcqv73cfI270101.shtml" target="_blank" rel="noopener">央视网·新闻联播</a></p>
+</article>
+
+<div id="fast-dom"></div>
+<section class="fast"><h3>国内联播快讯</h3><ul><li><b>1、第四次全国农业普查登记工作全面展开。</b></li><li><b>2、个人消费贷款可继续享受财政贴息。</b></li><li><b>3、全国统一军人家属证今天起正式启用。</b></li><li><b>4、第33届世界大学生冬季运动会火炬传递举行。</b></li><li><b>5、2026年约12亿人次走进电影院。</b></li></ul></section>
+<p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDEvwfMP6oCXFx2678ir0vg270101.shtml" target="_blank" rel="noopener">央视网·国内联播快讯</a></p>
+
+<div id="fast-intl"></div>
+<section class="fast"><h3>国际联播快讯</h3><ul><li><b>1、伊朗称已准备好果断回应任何侵略。</b></li><li><b>2、古巴领导人：古美对话应以平等为基础。</b></li></ul></section>
+<p class="src">来源：<a href="https://tv.cctv.com/2027/01/01/VIDEiQWSlxlF8BuZON7ZqN5x270101.shtml" target="_blank" rel="noopener">央视网·国际联播快讯</a></p>
+
+<footer>
+  本日报由自动化整理生成，内容来源：央视网（CCTV）《新闻联播》官方页面及新华社、人民网等公开报道；时长为按节目画面估算的近似值；仅作个人学习参考。<br>
+  日期：2027年1月1日 · 生成时间：2027-01-02 07:07（北京时间）
+</footer>
+</div>
+<script src="../assets/calendar.js" defer></script>
+</body>
+</html>
